@@ -15,7 +15,7 @@ from torch_geometric.nn.pool import knn_graph
 from torch_scatter import scatter_sum
 from ..modules.uniif_module import *
 from transformers import AutoTokenizer
-tokenizer = AutoTokenizer.from_pretrained("facebook/esm2_t33_650M_UR50D", cache_dir="/gaozhangyang/model_zoom/transformers") # mask token: 32
+tokenizer = AutoTokenizer.from_pretrained("facebook/esm2_t33_650M_UR50D", cache_dir="./.cache/model_zoom/transformers") # mask token: 32
 
 def _normalize(tensor, dim=-1):
     '''
