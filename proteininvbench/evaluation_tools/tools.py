@@ -2,7 +2,7 @@ import os
 import os.path as osp
 import torch
 import numpy as np
-from PInvBench.evaluation_tools.design_interface import MInterface
+from proteininvbench.evaluation_tools.design_interface import MInterface
 import json
 from transformers import AutoTokenizer
 from sklearn.metrics import f1_score
@@ -111,7 +111,7 @@ def reload_model(data_name,model_name):
     return model
 
 def inference(model, protein_input, model_name, topk=5, temp=1.0):
-    from PInvBench.src.datasets.featurizer import MyTokenizer, featurize_GTrans, featurize_GVP, featurize_ProteinMPNN,featurize_UniIF
+    from proteininvbench.src.datasets.featurizer import MyTokenizer, featurize_GTrans, featurize_GVP, featurize_ProteinMPNN,featurize_UniIF
 
 
     with torch.no_grad():
