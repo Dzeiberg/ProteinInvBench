@@ -39,14 +39,35 @@ This repository is an open-source project for benchmarking structure-based prote
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
+## Installation
 
+1. Install the package:
+   ```bash
+   # For development (code changes take effect immediately)
+    pip install -e .
 
-## Install via pip
-```bash
-pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.4.0+cu121.html
-pip install -r requirements.txt
-pip install PInvBench==0.1.0
-```
+    # For regular use
+    pip install .
+   ```
+2. Install `torch-scatter`
+    ```bash
+    # For CUDA 12.8
+    pip install torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.7.0+cu128.html
+
+    # For CUDA 12.6
+    pip install torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.7.0+cu126.html
+
+    # For CUDA 12.1
+    pip install torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.7.0+cu121.html
+
+    # For CUDA 11.8
+    pip install torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.7.0+cu118.html
+
+    # For CPU only
+    pip install torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.7.0+cpu.html
+    ```
+    Check your CUDA version with: `nvcc --version` or `nvidia-smi`
+
 
 ## Overview
 
